@@ -2,7 +2,7 @@
 // 12/15: 화면(index.html)은 저장본을 먼저 바로 보여 주고(약한 와이파이에서도 반쯤 열리다 멈추지 않게),
 //        새 버전은 뒤에서 받아 저장한다. 저장본이 바뀌면 그 시각을 './__updated'에 적고 'page-updated'를 보낸다.
 //        화면은 그 시각이 자기가 열린 시각보다 나중이면 '다시 열기' 띠를 보여 준다.
-const CACHE = 'sapporo-202612150500';   // 올릴 때마다 바꾸기
+const CACHE = 'sapporo-202612151910';   // 올릴 때마다 바꾸기
 const CORE = ['./manifest.json', './icon-192.png', './icon-512.png', './apple-touch-icon.png'];
 const MARK = './__updated';
 function stamp(r) { return r ? (r.headers.get('etag') || r.headers.get('last-modified') || '') : ''; }
