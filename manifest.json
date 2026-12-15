@@ -1,13 +1,13 @@
 {
   "name": "삿포로 5박 6일",
   "short_name": "삿포로",
-  "description": "12월 19일 ~ 24일 여행 지도와 일정",
+  "description": "12월 20일 ~ 25일 여행 지도와 일정",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait",
-  "background_color": "#EEF2F5",
-  "theme_color": "#1B2530",
+  "background_color": "#FFFFFF",
+  "theme_color": "#FFFFFF",
   "lang": "ko",
   "icons": [
     {
